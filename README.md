@@ -223,12 +223,12 @@ users/{uid}
 
 ## 8. 실행 화면
 
-| 로그인 / 회원가입 | 메인 화면 |
-|---|---|---|
-| <img width="1280" height="764" alt="스크린샷 2026-12-18 160229" src="https://github.com/user-attachments/assets/0ecdc0fd-223d-425b-89b3-ee30f5f824a0" /> | <img width="1280" height="760" alt="스크린샷 2026-12-18 160236" src="https://github.com/user-attachments/assets/abdf3880-1e43-4918-aded-75f57b6cffda" /> | <img width="1280" height="764" alt="스크린샷 2026-12-18 155843" src="https://github.com/user-attachments/assets/a4c892ea-2876-4eb2-ba1b-9008f88c67ae" />
 
+| 로그인 화면 | 회원가입 화면 | 메인 화면 |
+|---|---|---|
+| <img width="100%" src="https://github.com/user-attachments/assets/0ecdc0fd-223d-425b-89b3-ee30f5f824a0" /> | <img width="100%" src="https://github.com/user-attachments/assets/abdf3880-1e43-4918-aded-75f57b6cffda" /> | <img width="100%" src="https://github.com/user-attachments/assets/a4c892ea-2876-4eb2-ba1b-9008f88c67ae" /> |
 
 | 상세 화면 | 마이페이지 |
 |---|---|
-| <img width="1280" height="763" alt="스크린샷 2026-12-18 160126" src="https://github.com/user-attachments/assets/e1a8bf52-921f-42ae-879b-1e613c9617c5" />
- | <img width="1280" height="762" alt="스크린샷 2026-12-18 160219" src="https://github.com/user-attachments/assets/d08936d3-a5bc-4c99-84eb-ce7807911461" /> |
+| <img width="100%" src="https://github.com/user-attachments/assets/e1a8bf52-921f-42ae-879b-1e613c9617c5" /> | <img width="100%" src="https://github.com/user-attachments/assets/d08936d3-a5bc-4c99-84eb-ce7807911461" /> |
+
